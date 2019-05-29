@@ -7,7 +7,7 @@ Além das _User Stories_ foram concluídas as seguintes atividades de estudo e d
 - Os integrantes escolheram as _issues_ para trabalhar na próxima sprint:
     - Célio Júnior:
     - Hudson Alves:
-    - Pedro Henrique:
+    - Pedro Henrique: "Como professor do CIC, eu desejo me cadastar no sistema"
     - Pedro Lucas: "Recuperação de senha de aluno".
 
 # 2. Retrospectiva
