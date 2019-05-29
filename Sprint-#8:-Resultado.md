@@ -4,6 +4,8 @@ _User Stories_ entregues:
 
 Além das _User Stories_ foram concluídas as seguintes atividades de estudo e documentação:
 - Wiki: fizemos uma pequena mudança na política de _branching_ incluindo o semestre e o ano à _branch_ `develop`;
+- Wiki: estamos de acordo com as demais características definidas na wiki do projeto;
+- `README.md` alteramos a linha errada;
 - Os integrantes escolheram as _issues_ para trabalhar na próxima sprint:
     - Célio Júnior:
     - Hudson Alves:
