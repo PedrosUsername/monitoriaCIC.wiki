@@ -1,8 +1,6 @@
 # 1. Resumo da Sprint
 _User Stories_ entregues:
-- Eu, enquanto professor consigo adicionar uma disciplina;
-- Eu, enquanto administrador, consigo apagar um professor;
-- Eu, enquanto usuário, consigo pesquisar por disciplinas;
+
 
 Além das _User Stories_ foram concluídas as seguintes atividades de estudo e documentação:
 - Wiki: fizemos uma pequena mudança na política de _branching_ incluindo o semestre e o ano à _branch_ `develop`;
