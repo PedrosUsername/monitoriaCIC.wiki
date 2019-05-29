@@ -31,3 +31,6 @@ Além das _User Stories_ foram concluídas as seguintes atividades de estudo e d
 Não elaboramos nenhum gráfico nesta sprint.
 
 # 4. Análise do Scrum Master
+Houve alguns conflitos de interesses nos primeiros dias da primeira sprint, relacionados aos padrões que seriam adotados agora para o projeto. Mas a maturidade da equipe e o contole emocional do scrum master permitiram que essas dificuldades fossem rapidamente superadas.
+
+Pode-se concentrar o foco do time então na instalação e na configuração dos ambientes de desenvolvimento, assim como na elaboração de documentações iniciais. Com isso a primeira sprint serviu maravilhosamente bem para unir a equipe e para solidificar as bases do projeto monitoria_CiC_2019.
