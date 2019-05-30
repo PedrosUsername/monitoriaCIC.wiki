@@ -8,7 +8,7 @@ Além das _User Stories_ foram concluídas as seguintes atividades de estudo e d
 - `README.md`: alteramos a instrução errada;
 - Os integrantes escolheram as _issues_ para trabalhar na próxima sprint:
     - Célio Júnior:
-    - Hudson Alves:
+    - Hudson Alves: "Como aluno quero visualizar o histórico de disciplinas que fui monitor"
     - Pedro Henrique: "Como professor do CIC, eu desejo me cadastar no sistema"
     - Pedro Lucas: "Recuperação de senha de aluno".
 
